@@ -5,7 +5,7 @@ name: verifier-gates
 
 on:
   push:
-    branches: [main]
+    branches: [master]
   pull_request:
   schedule:
     - cron: "0 6 * * 1"   # Monday 06:00 UTC
